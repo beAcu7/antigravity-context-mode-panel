@@ -1,0 +1,14 @@
+{
+  "name": "antigravity-context-mode-app-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Zero-runtime-dependency MCP App server providing a visual Context Mode dashboard for Antigravity.",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/ext-apps": "^1.0.0",
+    "esbuild": "^0.25.0"
+  }
+}

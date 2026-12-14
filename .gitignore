@@ -1,0 +1,12 @@
+# Build / dev dependencies (server/app.html is prebuilt so users need zero npm install)
+node_modules/
+server/node_modules/
+package-lock.json
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+.vscode/
+.idea/

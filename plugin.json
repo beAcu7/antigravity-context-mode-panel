@@ -1,0 +1,18 @@
+{
+  "name": "context-mode-app",
+  "displayName": "Context Mode",
+  "version": "1.0.0",
+  "description": "Interactive Antigravity MCP App dashboard for context-mode: visualize token/byte savings, 7-day trends, tool breakdowns, live FTS5 index search, diagnostics, and index cleanup without modifying context-mode itself.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "beAcu7",
+    "url": "https://github.com/beAcu7"
+  },
+  "homepage": "https://github.com/beAcu7/antigravity-context-mode-panel",
+  "repository": "https://github.com/beAcu7/antigravity-context-mode-panel",
+  "suggestedPrompts": [
+    "打开 Context Mode 面板",
+    "查看 Context Mode 节省统计面板",
+    "Open the Context Mode dashboard panel"
+  ]
+}
